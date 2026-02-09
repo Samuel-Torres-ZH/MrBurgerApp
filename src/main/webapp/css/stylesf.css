@@ -1,0 +1,24 @@
+@charset "ISO-8859-1";
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+	height: 100vh;
+    background-image: url('../images/fondo-form.png');
+    background-size: contain;
+    background-size: cover; 
+    background-position: center; 
+}
+
+.card-header h2{
+	text-align: center;
+}
+
+.btn-custom{
+	background-color: red;
+	border-color: purple;
+}
+

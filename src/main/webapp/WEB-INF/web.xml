@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="4.0"
+	xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee
+http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd">
+	<display-name>MisterBurguer</display-name>
+	<servlet>
+		<servlet-name>UserRegister</servlet-name>
+		<servlet-class>pe.org.misterburguer.controller.UserRegister</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>UserRegister</servlet-name>
+		<url-pattern>/register</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>AgregarCarrito</servlet-name>
+		<servlet-class>pe.org.misterburguer.controller.AgregarCarritoServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>AgregarCarrito</servlet-name>
+		<url-pattern>/agregar-carrito</url-pattern>
+	</servlet-mapping>
+
+</web-app>
